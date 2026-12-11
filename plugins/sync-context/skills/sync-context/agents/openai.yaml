@@ -1,4 +1,0 @@
-interface:
-  display_name: "Sync Context"
-  short_description: "Check instructions and session settings before resuming"
-  default_prompt: "Use $sync-context check to compare saved preferences with this session without resuming work."

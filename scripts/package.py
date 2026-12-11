@@ -4,14 +4,14 @@ from pathlib import Path
 from zipfile import ZipFile, ZipInfo
 
 ROOT = Path(__file__).resolve().parents[1]
-PLUGIN = ROOT / "plugins/sync-context"
-OUTPUT = ROOT / "dist/sync-context.zip"
+PLUGIN = ROOT / "plugins/agent-refresh"
+OUTPUT = ROOT / "dist/agent-refresh.zip"
 FILES = (
     "plugin.json",
     "assets/icon.png",
-    "skills/sync-context/SKILL.md",
-    "skills/sync-context/agents/openai.yaml",
-    "skills/sync-context/scripts/read_settings.py",
+    "skills/agent-refresh/SKILL.md",
+    "skills/agent-refresh/agents/openai.yaml",
+    "skills/agent-refresh/scripts/read_settings.py",
 )
 
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Refresh"
+  short_description: "Check instructions and session settings before resuming"
+  default_prompt: "Use $agent-refresh check to compare saved preferences with this session without resuming work."

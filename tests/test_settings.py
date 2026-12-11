@@ -8,7 +8,7 @@ import unittest
 
 
 SCRIPT = (Path(__file__).resolve().parents[1] /
-          "plugins/sync-context/skills/sync-context/scripts/read_settings.py")
+          "plugins/agent-refresh/skills/agent-refresh/scripts/read_settings.py")
 SECRET = "sk-FAKE-credential-0123456789"
 
 
